@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест на депрессию по шкале Бека</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1 id="title">Тест на депрессию по шкале Бека</h1>
+        
+        <div class="language-selector">
+            <button class="language-btn active" data-lang="ru">Русский</button>
+            <button class="language-btn" data-lang="en">English</button>
+            <button class="language-btn" data-lang="fr">Français</button>
+        </div>
+        
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress" id="progress-bar"></div>
+            </div>
+            <div class="progress-text" id="progress-text">Вопрос 1 из 21</div>
+        </div>
+        
+        <div id="questions-container">
+            <!-- Вопросы будут добавлены динамически -->
+        </div>
+        
+        <div class="navigation">
+            <button id="prev-btn" class="nav-btn" disabled>Назад</button>
+            <button id="next-btn" class="nav-btn">Далее</button>
+        </div>
+        
+        <button id="submit-btn" class="submit-btn" style="display: none;">Получить результат</button>
+        
+        <div id="result" class="result">
+            <!-- Результат будет добавлен динамически -->
+        </div>
+        
+        <div class="disclaimer" id="disclaimer">
+            Внимание: Этот тест является лишь инструментом для самодиагностики и не заменяет консультацию специалиста. Если вы испытываете серьезные симптомы, обратитесь к врачу.
+        </div>
+    </div>
+</body>
+</html>
